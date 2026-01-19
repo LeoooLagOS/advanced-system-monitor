@@ -1,0 +1,11 @@
+#virtual environment
+.venv/
+venv/
+
+#python cache
+__pycache__/
+*.py[cod]
+
+# OS generated
+.DS_Store
+
